@@ -1,0 +1,116 @@
+/* ================= RESET BÁSICO ================= */
+/* Elimino márgenes y paddings por defecto y uso una fuente base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= ESTILO GLOBAL DEL BODY ================= */
+body {
+  background-color: #f3f3f3;
+  padding: 20px;
+}
+
+/* ================= CABECERA / NAVBAR ================= */
+/* Estilo del contenedor de la cabecera */
+header {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+/* Distribuyo los elementos del nav en línea */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Estilo básico de los enlaces del menú */
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Estilo del formulario de búsqueda */
+nav form {
+  flex: 1; /* ocupa todo el espacio disponible entre enlaces */
+  display: flex;
+  align-items: center;
+  background: #e9e9e9;
+  padding: 6px 10px;
+  border-radius: 20px;
+  gap: 8px;
+}
+
+/* El input de búsqueda sin bordes, integrado en la cápsula */
+nav form input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+/* Cursor tipo mano al pasar por summary (menú desplegable) */
+details > summary {
+  cursor: pointer;
+}
+
+/* ================= GRID TIPO PINTEREST ================= */
+/* Contenedor flexible que reparte las tarjetas en columnas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* ================= TARJETAS / CARDS ================= */
+/* Cada imagen va dentro de una tarjeta con sombra y bordes redondeados */
+.card {
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto al pasar el ratón: la tarjeta se "levanta" un poco */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Las imágenes ocupan todo el ancho de la card */
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+footer ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+footer li {
+  margin: 4px 0;
+}
+
+footer a {
+  text-decoration: none;
+  color: #333;
+}
